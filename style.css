@@ -1,0 +1,17 @@
+body{
+    background-image: url(/bg-image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.caixa{
+    background-color: burlywood;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 800px;
+    box-sizing: border-box;
+}
+img{
+    width: 750px;
+}
